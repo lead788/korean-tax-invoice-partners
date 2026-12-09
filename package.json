@@ -1,0 +1,52 @@
+{
+  "name": "korean-tax-invoice-partners",
+  "version": "1.0.0",
+  "description": "사업자의 전자세금계산서 거래처 목록과 품목 목록을 본인 승인으로 불러오는 Node.js 라이브러리 | Load the trading-partner and item lists from a business's electronic tax invoices with its representative's approval.",
+  "keywords": [
+    "korean",
+    "korea",
+    "tax-invoice",
+    "etax",
+    "trading-partners",
+    "전자세금계산서",
+    "거래처목록",
+    "품목목록",
+    "세금계산서거래처",
+    "회계자동화",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_etax_client_list?utm_source=npm&utm_medium=lib&utm_campaign=korean-tax-invoice-partners",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-tax-invoice-partners.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-tax-invoice-partners/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}

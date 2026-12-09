@@ -1,6 +1,6 @@
 {
   "name": "korean-tax-invoice-partners",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "사업자의 전자세금계산서 거래처 목록과 품목 목록을 본인 승인으로 불러오는 Node.js 라이브러리 | Load the trading-partner and item lists from a business's electronic tax invoices with its representative's approval.",
   "keywords": [
     "korean",

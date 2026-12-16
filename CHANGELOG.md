@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+
+- `business_type`·`cert_type` 입력 설명에서 빠졌던 문장을 복원했습니다(법인은 공동인증서 필수, 증명 종류 기본값 B0006).
+- Restored truncated descriptions of the `business_type` and `cert_type` inputs.
+
 ## 1.0.5
 
 - README 의 에이픽 전체 상품 표를 최신 목록으로 갱신했습니다(경매 물건 권리분석 묶음·기업 공시 분석 등 새 상품 반영, 폐지 상품 제외).

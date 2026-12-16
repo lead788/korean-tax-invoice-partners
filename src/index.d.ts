@@ -34,7 +34,7 @@ export interface RequestTaxInvoiceClientsInput {
 	businessNo: string;
 	/** 거래처 이름 일부로 걸러 볼 때 쓴다(40자 이내) */
 	keyword?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 personal */
+	/** 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal */
 	business_type?: string;
 }
 /** 전자세금계산서 거래처 목록 조회 요청 */
@@ -62,7 +62,7 @@ export interface RequestTaxInvoiceItemsInput {
 	businessNo: string;
 	/** 품목 이름 일부로 걸러 볼 때 쓴다(40자 이내) */
 	keyword?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 personal */
+	/** 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal */
 	business_type?: string;
 }
 /** 전자세금계산서 내품목 목록 조회 요청 */

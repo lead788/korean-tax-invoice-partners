@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.7
+
+- 요금 안내를 새 요금으로 갱신했습니다: 접수할 때 전액을 한 번에 결제하고, 결과는 1회 무료, 2회부터 회당 20P입니다.
+- Pricing notes updated: the full price is paid once at submission; the first result delivery is free and each delivery from the second costs 20P.
+
 ## 1.0.6
 
 - `business_type`·`cert_type` 입력 설명에서 빠졌던 문장을 복원했습니다(법인은 공동인증서 필수, 증명 종류 기본값 B0006).
